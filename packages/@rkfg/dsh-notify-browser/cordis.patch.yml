@@ -1,0 +1,8 @@
+# Bundle layer of @rkfg/dsh-notify-browser: it turns the installed package into plugin
+# rows for whatever profile the package is installed into.
+#
+# A patch-layer row resolves `name` through the package's `exports` map, so the module is
+# named by package subpath and never by a path on the installing machine.
+- insert:
+    - id: notify-browser
+      name: '@rkfg/dsh-notify-browser'

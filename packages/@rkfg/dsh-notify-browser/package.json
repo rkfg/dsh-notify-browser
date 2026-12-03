@@ -1,0 +1,60 @@
+{
+  "name": "@rkfg/dsh-notify-browser",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Audio notifications for DeepSeek Harness played by the browser tab, so they are heard on the machine you look at even when the harness runs over SSH.",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "README.ru.md"
+  ],
+  "icon": "./icon.svg",
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rkfg/dsh-notify-browser.git",
+    "directory": "packages/@rkfg/dsh-notify-browser"
+  },
+  "bugs": {
+    "url": "https://github.com/rkfg/dsh-notify-browser/issues"
+  },
+  "homepage": "https://github.com/rkfg/dsh-notify-browser",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "notifications",
+    "audio"
+  ],
+  "author": "rkfg <rkfg@rkfg.me>",
+  "license": "MIT",
+  "scripts": {
+    "check": "bash ../../../scripts/check.sh"
+  }
+}

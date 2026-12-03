@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Browser Audio Alerts",
+    "description": "Audio notifications played by the browser tab when a task finishes, approval is needed, or a session fails."
+  }
+}
