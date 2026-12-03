@@ -1,6 +1,6 @@
 {
   "name": "@rkfg/dsh-notify-browser",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Audio notifications for DeepSeek Harness played by the browser tab, so they are heard on the machine you look at even when the harness runs over SSH.",
   "dsh": {
