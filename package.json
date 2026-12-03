@@ -1,0 +1,18 @@
+{
+  "name": "dsh-notify-browser-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace for the DeepSeek Harness notify-browser plugin: audio notifications played by the browser tab.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/@rkfg/*"
+  ],
+  "devDependencies": {
+    "@deepseek-ai/dsh": "0.2.2-rc.5"
+  },
+  "scripts": {
+    "lint": "bash scripts/lint.sh",
+    "check": "bash scripts/check.sh",
+    "test": "node test/browser-bundle.test.mjs"
+  }
+}
